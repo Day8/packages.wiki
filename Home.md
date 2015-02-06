@@ -2,6 +2,12 @@ Welcome to the CLJSJS wiki!
 
 ## Packaging
 
-1. [[Packaging foreign libs]]
-1. [[Packaging Closure libs]]
-1. [[Packaging CSS (?)]]
+### Foreign Libraries
+
+### Closure Libraries
+
+See [this discussion](https://github.com/cljsjs/packages/issues/28)
+
+### CSS
+
+Up for debate
