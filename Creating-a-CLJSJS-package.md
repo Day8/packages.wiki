@@ -4,7 +4,7 @@ The following list goes through the process, step-by-step:
 
 *****
 
-### 0. Fork this repository and create a branch for your work
+### 0. Fork this repository and create a branch
 
 You'll do your work in this branch in order to submit the package later.
 
