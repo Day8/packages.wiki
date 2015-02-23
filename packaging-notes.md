@@ -46,8 +46,7 @@ File details:
 Thus, build.boot contains instructions to do the following.
 
 - __download__ your library from a URL, verify [checksum](#checksum), and unzip if needed
-  - (files are downloaded to a temp directory)
-- __move__ downloaded files from the temp directory to the target directory
+- __move__ downloaded files to the target directory
 - __minify__ files from the target directory to another location in target directory
 - __generate__ the deps.cljs
 
