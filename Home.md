@@ -1,4 +1,37 @@
-Welcome to the CLJSJS wiki!
+# Contributing to CLJSJS
+
+CLJSJS is an effort to package Javascript libraries to be able to use
+them from within Clojurescript.
+
+### Why CLJSJS exists
+
+To keep the compiled Javascript as small as possible Clojurescript
+utilizes the [Closure compiler]. The Closure compiler provides different
+optimization modes, the most effective one being called `advanced`.
+With `advanced` optimizations the compiler will munge variable names
+to make them take up less space. This essentially requires you to supply
+a list of names that should not be changed, these lists are supplied to
+the compiler in the form of [Extern files].
+
+Because these Extern files are a specific requirement for using Javascript
+libraries with Clojurescript we can not make use of existing packages from
+packaging systems like NPM or Bower.
+
+# How to help
+
+CLJSJS is a community effort that depends on contributors to support a
+wide range of Javascript libraries. If you want to help there are a
+few things you can do:
+
+1. **Use the packages provided by CLJSJS and report issues**
+1. **Watch the [cljsjs/packages] repo and help other users**
+1. **Contribute new packages.** [Packaging Guide]
+1. **Improve this wiki**
+
+[Closure compiler]: https://developers.google.com/closure/compiler/
+[Extern files]: https://github.com/cljsjs/packages/wiki/Creating-an-externs-file
+[Packaging Guide]: https://github.com/cljsjs/packages/wiki/Creating-a-CLJSJS-package
+[cljsjs/packages]: https://github.com/cljsjs/packages/subscription
 
 ## Packaging
 
