@@ -1,4 +1,3 @@
-
 Packaging up a JavaScript library for use in ClojureScript is usually
 not too difficult.
 
@@ -138,6 +137,8 @@ on freenode or submitting an Issue here.
 
 1. **Submit a Pull Request**
 
-   That's it!
+   That's it! Thank you for making the effort! Please do open issues
+   if you have any suggestions how to improve the packaging process or
+   have other ideas you'd like to discuss.
 
 
