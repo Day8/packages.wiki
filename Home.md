@@ -7,7 +7,7 @@ them from within Clojurescript.
 
 ### Why CLJSJS exists
 
-To keep the compiled Javascript as small as possible Clojurescript
+To optimise the compiled Javascript Clojurescript
 utilizes the [Closure compiler]. The Closure compiler provides different
 optimization modes, the most effective one being called `advanced`.
 With `advanced` optimizations the compiler will munge variable names
