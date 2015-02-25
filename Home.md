@@ -1,8 +1,9 @@
+<img src="https://dl.dropboxusercontent.com/u/453692/cljsjs-logo.png"
+  alt="CLJSJS logo" align="right" />
+
 CLJSJS is an effort to package Javascript libraries to be able to use
 them from within Clojurescript.
 
-<img src="https://dl.dropboxusercontent.com/u/453692/cljsjs-logo.png"
-  alt="CLJSJS logo" align="right" />
 
 ### Why CLJSJS exists
 
