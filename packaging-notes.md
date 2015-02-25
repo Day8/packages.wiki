@@ -11,7 +11,7 @@ your-library/
             └── your-library.ext.js
 ```
 
-`*.ext.js` is the externs file for your library.  You can read [[this article|Creating an externs file]] to learn how to create one.
+`*.ext.js` is the externs file for your library.  You can read [[this article|Creating Externs]] to learn how to create one.
 
 `build.boot` contains instructions for downloading the library files from a URL, and then
 packaging it.  Let's skip ahead to what `build.boot` produces so we can better understand what we need to tune in build.boot and why:

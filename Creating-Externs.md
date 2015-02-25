@@ -1,6 +1,9 @@
 ## Why do we need externs?
 
-When a ClojureScript project uses external JS libraries, the external references to those libraries will be munged when compiling in Advanced Optimizations mode.  This is the result of the Google Closure compiler aggressively renaming all unexported symbols. [details here]
+When a ClojureScript project uses external JS libraries, the external
+references to those libraries will be munged when compiling in
+Advanced Optimizations mode.  This is the result of the Google Closure
+compiler aggressively renaming all unexported symbols. [details here]
 
 ```
 (CLJS code) -----------> (Closure-safe JS Code) ------------> (Optimized JS)
@@ -14,11 +17,19 @@ When a ClojureScript project uses external JS libraries, the external references
                   they are defined in an externs file.
 ```
 
-Since the majority of Javascript libraries do not follow Google Closure's coding standards for advanced optimization, they cannot simply be fed into the Google Closure compiler.  Thus, the compiler allows for an externs file describing which external symbols are not to be touched during optimization.
+Since the majority of Javascript libraries do not follow Google
+Closure's coding standards for advanced optimization, they cannot
+simply be fed into the Google Closure compiler.  Thus, the compiler
+allows for an externs file describing which external symbols are not
+to be touched during optimization.
 
 ## What are externs exactly?
 
-An externs file is a normal Javascript file that only contains functions and variable *declarations*.  Declared functions have empty bodies.  Declared variables can be `var` statements without assignment, or a can be an object containing other variables and functions.
+An externs file is a normal Javascript file that only contains
+functions and variable *declarations*.  Declared functions have empty
+bodies.  Declared variables can be `var` statements without
+assignment, or a can be an object containing other variables and
+functions.
 
 ```js
 function hello() {}
@@ -29,7 +40,10 @@ var nested = {
 };
 ```
 
-The function and variable declarations can contain optional [annotations] in the form of JSDoc comment tags.  This is mainly useful for us to tell Google Closure which functions are constructors for defining types, and if a variable is of a specific type.
+The function and variable declarations can contain optional
+[annotations] in the form of JSDoc comment tags.  This is mainly
+useful for us to tell Google Closure which functions are constructors
+for defining types, and if a variable is of a specific type.
 
 ```js
 /** @interface */
@@ -67,6 +81,7 @@ var foo;
 ## Open Questions
 
 - How are some of the cljsjs package externs generated with so many annotations?
+- Is there a way we can automate the testing externs to some extent?
 
 [details here]:https://developers.google.com/closure/compiler/docs/api-tutorial3#externs
 [annotations]:https://developers.google.com/closure/compiler/docs/js-for-compiler

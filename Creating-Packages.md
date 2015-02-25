@@ -29,7 +29,7 @@ on freenode or submitting an Issue here.
 
    If you aren't familiar with externs, read about [what they are and how
    to create
-   them](https://github.com/cljsjs/packages/wiki/Creating-an-externs-file).
+   them](https://github.com/cljsjs/packages/wiki/Creating-Externs).
 
    Add your externs file to the following location:
 
