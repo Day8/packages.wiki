@@ -11,8 +11,8 @@ To optimise the compiled Javascript Clojurescript
 utilizes the [Closure compiler]. The Closure compiler provides different
 optimization modes, the most effective one being called `advanced`.
 With `advanced` optimizations the compiler will munge variable names
-to make them take up less space. This essentially requires you to supply
-a list of names that should not be changed when using 3rd party code. 
+to make them take up less space. When using 3rd party code this 
+requires you to supply a list of names that should not be changed.
 These lists are supplied to the compiler in the form of [Extern files].
 
 Because these Extern files are a specific requirement for using Javascript
