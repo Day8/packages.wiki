@@ -1,9 +1,13 @@
 Packaging up a JavaScript library for use in ClojureScript is usually
 not too difficult.
 
+> While it's the rare case please note that some JS libraries are
+> written in a Google Closure compatible way and do require a slightly
+> different process. See [this discussion](https://github.com/cljsjs/packages/issues/28)
+
 The following list goes through the process, step-by-step.  If you
 encounter any problems, consider asking for help at `#clojurescript`
-on freenode or submitting an Issue here.
+on freenode or submitting an issue here.
 
 1. **Fork this repository and create a branch**
 
@@ -11,8 +15,8 @@ on freenode or submitting an Issue here.
 
 1. **Find the library's source code**
 
-   This will usually be via a service like GitHub, CDNJS or the library's
-   homepage. A zip file with the source is fine.
+   This will usually be via a service like GitHub, CDNJS or the
+   library's homepage. A zip file with the source is fine.
 
 1. **Create a directory structure for the package**
 
