@@ -19,7 +19,7 @@ Because these Extern files are a specific requirement for using Javascript
 libraries with Clojurescript we can not make use of existing packages from
 packaging systems like NPM or Bower.
 
-# How to help
+### Contribute
 
 CLJSJS is a community effort that depends on contributors to support a
 wide range of Javascript libraries. If you want to help there are a
