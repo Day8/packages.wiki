@@ -60,6 +60,7 @@ This file will describe how the package can be built and should reside in the li
 All builds should minimally contain the following:
 
 - a **version** `(def +version+ "X.Y.Z-0")`
+  We use the library's version for the first semver digits major.minor.patch and we append a hyphen and a cljsjs revision count (starting at zero).
 - a **pom file** `(task-options! pom {...})`
 - a **package task** `(deftask package [] ...)`
 
