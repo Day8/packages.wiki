@@ -1,3 +1,4 @@
+
 Packaging up a JavaScript library for use in ClojureScript is usually
 not too difficult.
 
@@ -46,28 +47,28 @@ on freenode or submitting an Issue here.
 
    These can be copied from existing packages to get started.
 
-   1.1 `build.boot`
+   5.1 `build.boot`
 
-    This file will describe how the package can be built and should reside
-    in the library's top-level directory.
+   This file will describe how the package can be built and should reside
+   in the library's top-level directory.
 
-    All builds should minimally contain the following:
+   All builds should minimally contain the following:
 
-     - a **version** `(def +version+ "X.Y.Z-0")`
-       We use the library's version for the first semver digits
-       major.minor.patch and we append a hyphen and a cljsjs revision
-       count (starting at zero).
-     - a **pom file** `(task-options! pom {...})`
-     - a **package task** `(deftask package [] ...)`
-       See next step for details.
+    - a **version** `(def +version+ "X.Y.Z-0")`
+      We use the library's version for the first semver digits
+      major.minor.patch and we append a hyphen and a cljsjs revision
+      count (starting at zero).
+    - a **pom file** `(task-options! pom {...})`
+    - a **package task** `(deftask package [] ...)`
+      See next step for details.
 
-   1.2 `README.md`
+   5.2 `README.md`
 
-    This file should reside in the library's top-level directory and
-    contain the following:
+   This file should reside in the library's top-level directory and
+   contain the following:
 
-     - the package's name and a placeholder for the version number.
-     - any specific instructions for its usage
+    - the package's name and a placeholder for the version number.
+    - any specific instructions for its usage
 
    **Consult existing library packages for examples.**
 
@@ -138,4 +139,5 @@ on freenode or submitting an Issue here.
 1. **Submit a Pull Request**
 
    That's it!
+
 
