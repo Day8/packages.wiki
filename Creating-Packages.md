@@ -31,8 +31,7 @@ on freenode or submitting an issue here.
 1. **Add an externs file for the library**
 
    If you aren't familiar with externs, read about [what they are and how
-   to create
-   them](https://github.com/cljsjs/packages/wiki/Creating-Externs).
+   to create them](https://github.com/cljsjs/packages/wiki/Creating-Externs).
 
    Add your externs file to the following location:
 

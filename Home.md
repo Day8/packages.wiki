@@ -31,8 +31,8 @@ few things you can do:
 1. **Improve this wiki**
 
 [Closure compiler]: https://developers.google.com/closure/compiler/
-[Extern files]: https://github.com/cljsjs/packages/wiki/Creating-an-externs-file
-[Packaging Guide]: https://github.com/cljsjs/packages/wiki/Creating-a-CLJSJS-package
+[Extern files]: https://github.com/cljsjs/packages/wiki/Creating-Externs
+[Packaging Guide]: https://github.com/cljsjs/packages/wiki/Creating-Packages
 [cljsjs/packages]: https://github.com/cljsjs/packages/subscription
 
 ### Documentation
