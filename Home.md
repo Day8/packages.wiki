@@ -35,14 +35,6 @@ few things you can do:
 [Packaging Guide]: https://github.com/cljsjs/packages/wiki/Creating-a-CLJSJS-package
 [cljsjs/packages]: https://github.com/cljsjs/packages/subscription
 
-## Packaging
+### Documentation
 
-### Foreign Libraries
-
-### Closure Libraries
-
-See [this discussion](https://github.com/cljsjs/packages/issues/28)
-
-### CSS
-
-Up for debate
+The sidebar in this wiki should give a good glance at what's available.
