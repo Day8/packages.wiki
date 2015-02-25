@@ -1,5 +1,3 @@
-# Contributing to CLJSJS
-
 CLJSJS is an effort to package Javascript libraries to be able to use
 them from within Clojurescript.
 
