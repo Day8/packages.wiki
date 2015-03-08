@@ -60,7 +60,7 @@ var foo;
 
 - [chance externs](https://github.com/cljsjs/packages/blob/master/chance/resources/cljsjs/common/chance.ext.js)
 - [csv externs](https://github.com/cljsjs/packages/blob/master/csv/resources/cljsjs/common/csv.ext.js)
-- [d3 externs](https://github.com/cljsjs/packages/blob/master/d3/resources/cljsjs/common/d3.ext.js)
+- [d3 externs](https://github.com/cljsjs/packages/blob/master/d3/resources/cljsjs/d3/common/d3.ext.js)
 - [firebase externs](https://github.com/cljsjs/packages/blob/master/firebase/resources/cljsjs/common/firebase.ext.js)
 - [hammer externs](https://github.com/cljsjs/packages/blob/master/hammer/resources/cljsjs/common/hammer.ext.js)
 - [jquery externs](https://github.com/cljsjs/packages/blob/master/jquery/resources/cljsjs/common/jquery.ext.js)
