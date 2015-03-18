@@ -11,3 +11,19 @@ is meant to document and discuss ongoing efforts in this area.
   [boot-cljsjs #21](https://github.com/cljsjs/boot-cljsjs/issues/21)
   (fleshing this out into a Wiki page would be welcome).
 - A similar approach has been discussed in the [Hoplon forum](http://hoplon.discoursehosting.net/t/how-do-i-include-the-css-from-a-cljsjs-package/443/4)
+
+## By example, using `cljsjs/c3`:
+
+In `build.boot`:
+
+```clojure
+(deftask build []
+  (comp (sift :add-jar {'cljsjs/c3 #"^cljsjs/c3/common/c3.min.css$"})
+        (cljs)))
+```
+
+In `index.html`:
+
+```html
+<link rel="stylesheet" type="text/css" href="cljsjs/c3/common/c3.min.css">
+```
