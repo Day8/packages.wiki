@@ -10,3 +10,4 @@ is meant to document and discuss ongoing efforts in this area.
 - A Boot-specific solution utilizing the fileset is documented in
   [boot-cljsjs #21](https://github.com/cljsjs/boot-cljsjs/issues/21)
   (fleshing this out into a Wiki page would be welcome).
+- A similar approach has been discussed in the [Hoplon forum](http://hoplon.discoursehosting.net/t/how-do-i-include-the-css-from-a-cljsjs-package/443/4)
