@@ -138,10 +138,13 @@ on freenode or submitting an issue here.
    page. For best results, test with both `{:optimizations :none}` and
    `{:optimizations :advanced}` compilations.
 
+   > It's **really** important to run `boot package build-jar`.  Because 
+   > of the architecture of boot, if you just run `boot build-jar` the 
+   > jar WILL NOT include your javascript files.
+
 1. **Submit a Pull Request**
 
    That's it! Thank you for making the effort! Please do open issues
    if you have any suggestions how to improve the packaging process or
    have other ideas you'd like to discuss.
-
 
