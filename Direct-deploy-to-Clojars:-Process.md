@@ -10,7 +10,7 @@ Using the same build chain and deploying directly to clojars makes your package 
 
 ## Process
 - clone or pull latest master of this repo (seems the boot `push-release` requires a clean master)
-- create/update files in a package subfolder e.g. pako or raygun4cljs as per normal steps and rules in [cljsjs/packages](https://github.com/cljsjs/packages/wiki/Creating-Packages)
+- create/update files in a package subfolder e.g. pako or raygun4cljs as per normal steps and rules in [cljsjs/packages](https://github.com/cljsjs/packages/wiki/Creating-Packages)<br>In your build.boot you are likely downloading development & minified variants of the library either in zip or pure js form. Don't forget to download them in some temporary space and calculate new `md5sum` for each so that you can update the relevant :checksum in the build.boot task.
 - test the build locally from within package folder e.g. /raygun4cljs do:<br>`boot package build-jar`<br>and you should see something like:
 ```
     Downloading raygun.js
