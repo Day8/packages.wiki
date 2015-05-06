@@ -11,7 +11,7 @@ Using the same build chain and deploying directly to clojars makes your package 
 ## Process
 - clone or pull latest master of this repo (seems the boot `push-release` requires a clean master)
 - create/update files in a package subfolder e.g. pako or raygun4cljs as per normal steps and rules in [cljsjs/packages](https://github.com/cljsjs/packages/wiki/Creating-Packages)
-- test the build locally from within package folder e.g. /raygun4cljs do `boot package build-jar` and you should se something like
+- test the build locally from within package folder e.g. /raygun4cljs do:<br>`boot package build-jar`<br>and you should see something like:
 ```
     Downloading raygun.js
     Downloading raygun.min.js
